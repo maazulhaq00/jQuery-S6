@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- <script src="./script/jquery-4.1.0.min.js"></script> -->
+    <script
+      src="https://code.jquery.com/jquery-4.1.0.js"
+      integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4="
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <h2>Learning jQuery</h2>
+
+    <p id="para">Hello</p>
+    <script>
+
+        $(document).ready(
+            function (){
+                console.log("document loaded")
+            }
+        )
+
+        $("#para").click(function (){
+            console.log("para clicked")
+        })
+
+
+      console.log($);
+
+      let myheading = $("h2");
+
+      console.log(myheading);
+    </script>
+  </body>
+</html>

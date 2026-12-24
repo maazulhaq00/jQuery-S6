@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script
+      src="https://code.jquery.com/jquery-4.1.0.js"
+      integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4="
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <h2>Learning events</h2>
+
+    <input type="text" placeholder="Enter your name" id="name">
+
+    <button id="btn">Hello</button>
+
+
+    <script>
+        $(document).ready(function(){
+
+            $("#btn").click(function(){
+                console.log("button clicked")
+            })
+            $("#btn").dblclick(function(){
+                console.log("button clicked twic")
+            })
+            $("#btn").mouseenter(function(){
+                console.log("mouse enter in btn")
+            })
+            $("#btn").mouseleave(function(){
+                console.log("mouse leave the btn")
+            })
+
+            $("#name").keypress(function(){
+                console.log("keypresseddd")
+            })
+            $("#name").keyup(function(){
+                console.log("key up")
+            })
+            $("#name").keydown(function(){
+                console.log("key down")
+            })
+        })
+    </script>
+  </body>
+</html>
