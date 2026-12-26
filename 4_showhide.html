@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./script/jquery-4.1.0.min.js"></script>
+    <style>
+        #div1 {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+  </head>
+  <body>
+
+    <button id="btn1">show</button>
+    <button id="btn2">hide</button>
+    <button id="btn3">toggle</button>
+
+    <div id="div1">
+        Hello Class
+    </div>
+    
+  </body>
+  <script>
+    $(document).ready(function(){
+
+        $("#btn1").click(function(){
+
+            $("#div1").show(2000, function(){
+                console.log("div visible")
+            })
+
+        })
+
+        $("#btn2").click(function(){
+            $("#div1").hide(2000)
+        })
+
+        $("#btn3").click(function(){
+            $("#div1").toggle()
+        })
+
+    })
+  </script>
+</html>

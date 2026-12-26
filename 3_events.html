@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./script/jquery-4.1.0.min.js"></script>
+  </head>
+  <body>
+    <input type="text" placeholder="Enter your age" name="age" id="age" />
+
+    <p id="para"></p>
+
+    <script>
+      //   1.
+      //   $(document).ready(function () {
+
+      //     $("#age").focus(function () {
+      //       $("#para").text("Age is in focus");
+      //     });
+
+      //     $("#age").blur(function () {
+      //       $("#para").text("Age is blurred");
+      //     });
+      //   });
+
+      //   2.
+      //   $(document).ready(function () {
+      //     $("#age").on({
+      //       focus: function () {
+      //         $("#para").text("Age is in focus");
+      //       },
+      //       blur: function () {
+      //         $("#para").text("Age is blurred");
+      //       },
+      //     });
+      //   });
+
+      //   3.
+      $(document).ready(function () {
+        $("#age").on({
+
+          focus: function () {
+            $(this).css("background-color", "yellow");
+
+            $("#para").html("<b>Age is focused</b>");
+          },
+          blur: function () {
+            $(this).css("background-color", "gray");
+
+            $("#para").html("<b>Age is blurred</b>");
+          },
+
+        });
+      });
+    </script>
+  </body>
+</html>
