@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./script/jquery-4.1.0.min.js"></script>
+  </head>
+  <body>
+    <img
+      src="https://cdn.pixabay.com/photo/2015/04/23/22/00/new-year-background-736885_1280.jpg"
+      id="myPic"
+      width="300px"
+      alt=""
+    />
+
+    <br />
+
+    <button id="btn1">fade out</button>
+    <button id="btn2">fade in</button>
+    <button id="btn3">fade toggle</button>
+    <button id="btn4">fade half</button>
+
+    <script>
+      $(document).ready(function () {
+
+        $("#btn1").click(function () {
+            $("#myPic").fadeOut(5000, function(){
+                alert("Yayy fade out complete")
+            } )
+        });
+
+        $("#btn2").click(function () {
+            $("#myPic").fadeIn(5000)
+        });
+
+        $("#btn3").click(function () {
+            $("#myPic").fadeToggle(5000)
+        });
+
+        $("#btn4").click(function () {
+            $("#myPic").fadeTo(5000, 0.5)
+        });
+
+      });
+    </script>
+  </body>
+</html>
