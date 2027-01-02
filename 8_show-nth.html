@@ -7,6 +7,7 @@
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script src="./script/jquery-4.1.0.min.js"></script>
 
     <style>
         .container {
@@ -29,25 +30,25 @@
 
 </head>
 
-<body>
+<body data-bs-theme="light">
 
     <div class="container">
         <div class="row">
             <div class="col-4">
                 <div>
-                    <button>Div1</button>
+                    <button id="btn1">Div1</button>
                 </div>
                 <div>
-                    <button>Div2</button>
+                    <button id="btn2">Div2</button>
                 </div>
                 <div>
-                    <button>Div3</button>
+                    <button id="btn3">Div3</button>
                 </div>
                 <div>
-                    <button>Div4</button>
+                    <button id="btn4">Div4</button>
                 </div>
             </div>
-            <div id="displays" class="col-8">
+            <div class="col-8" id="displays">
                 <div>div 1</div>
                 <div>div 2</div>
                 <div>div 3</div>
@@ -57,8 +58,29 @@
     </div>
 
     <script>
+        
+        function showDiv(divNo){
+
+            $("#displays div").hide()
+            $(`#displays div:nth-child(${divNo})`).show()
+
+        }
+
         $(document).ready(function() {
 
+            $("#btn1").click(function (){
+                showDiv(1)
+            })
+            $("#btn2").click(function (){
+                showDiv(2)
+            })
+            $("#btn3").click(function (){
+                showDiv(3)
+            })
+            $("#btn4").click(function (){
+                showDiv(4)
+            })
+            
         })
     </script>
 
